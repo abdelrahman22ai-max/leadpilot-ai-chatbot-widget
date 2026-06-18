@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>BrightSmile Dental Clinic | Local AI-Powered Patient Support</title>
+    
+    <!-- Tailwind CSS for landing page layout (matching original Stitch UI config) -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f2f4f3",
+                        "background": "#f8faf9",
+                        "primary-fixed-dim": "#8fd2d1",
+                        "on-tertiary-fixed-variant": "#2d4b57",
+                        "primary-container": "#246b6a",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#2e3131",
+                        "outline-variant": "#bec8c7",
+                        "on-primary-container": "#a5e9e7",
+                        "secondary-fixed-dim": "#ffb693",
+                        "surface": "#f8faf9",
+                        "on-primary-fixed-variant": "#00504f",
+                        "tertiary-fixed": "#c8e7f7",
+                        "on-tertiary-container": "#c2e1f1",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d8dada",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#191c1c",
+                        "tertiary-container": "#486572",
+                        "surface-tint": "#206867",
+                        "secondary": "#a04100",
+                        "on-secondary": "#ffffff",
+                        "inverse-on-surface": "#eff1f0",
+                        "on-surface-variant": "#3f4948",
+                        "outline": "#6f7978",
+                        "on-secondary-fixed-variant": "#7a3000",
+                        "on-secondary-container": "#612400",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#accbda",
+                        "inverse-primary": "#8fd2d1",
+                        "on-primary-fixed": "#00201f",
+                        "secondary-fixed": "#ffdbcc",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#abefed",
+                        "secondary-container": "#ff7a2f",
+                        "surface-container-highest": "#e1e3e2",
+                        "surface-bright": "#f8faf9",
+                        "primary": "#005252",
+                        "surface-container-high": "#e6e9e8",
+                        "on-tertiary-fixed": "#001f29",
+                        "tertiary": "#304d5a",
+                        "on-secondary-fixed": "#351000",
+                        "on-primary": "#ffffff",
+                        "surface-container": "#eceeed",
+                        "on-error": "#ffffff",
+                        "on-background": "#191c1c",
+                        "surface-variant": "#e1e3e2",
+                        "brand-hero-bg": "#F3FAE6",
+                        "brand-navy": "#1F3D49"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "md": "1.5rem",
+                        "base": "4px",
+                        "sm": "1rem",
+                        "margin-mobile": "16px",
+                        "xs": "0.5rem",
+                        "xl": "4rem",
+                        "container-max": "1200px",
+                        "lg": "2.5rem"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "caption": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .card-shadow { box-shadow: 0 8px 30px rgba(31, 61, 73, 0.05); }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased">
+
+    <!-- Top Navigation Bar -->
+    <header class="bg-surface sticky top-0 z-40 shadow-sm transition-all duration-200">
+        <div class="flex justify-between items-center w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-[32px]">health_and_safety</span>
+                <h1 class="font-headline-sm md:font-headline-md text-headline-sm md:text-headline-md font-bold text-primary">
+                    BrightSmile Dental Clinic
+                </h1>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 font-body-md text-body-md">
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#services">Services</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#prices">Prices</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#contact">Contact</a>
+                <button onclick="window.toggleLeadPilotChat(true)" class="bg-secondary-container text-white px-8 py-3 rounded-2xl font-label-md text-label-md hover:brightness-110 transition-all shadow-sm">
+                    Book Appointment
+                </button>
+            </nav>
+            <button onclick="window.toggleLeadPilotChat(true)" class="md:hidden text-primary p-2">
+                <span class="material-symbols-outlined text-[28px]">chat</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-brand-hero-bg py-xl overflow-hidden">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex flex-col md:flex-row items-center gap-xl">
+                <div class="w-full md:w-1/2 space-y-md text-center md:text-left">
+                    <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-brand-navy max-w-xl">
+                        AI-Powered Dental Support, Anytime
+                    </h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Ask questions about our services, prices, opening hours, and booking. Experience the next generation of patient care.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-sm pt-xs justify-center md:justify-start">
+                        <button class="bg-secondary-container text-white px-lg py-4 rounded-2xl font-label-md text-label-md hover:scale-[1.02] transition-transform flex items-center justify-center gap-2" onclick="window.toggleLeadPilotChat(true)">
+                            <span class="material-symbols-outlined">chat</span>
+                            Start Chat
+                        </button>
+                        <a class="bg-primary text-white px-lg py-4 rounded-2xl font-label-md text-label-md hover:scale-[1.02] transition-transform text-center flex items-center justify-center gap-2" href="#services">
+                            <span class="material-symbols-outlined">medical_services</span>
+                            View Services
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 relative group">
+                    <div class="absolute -inset-4 bg-primary/5 rounded-full blur-3xl group-hover:bg-primary/10 transition-all"></div>
+                    <img alt="Modern dental clinic office" class="relative rounded-[32px] w-full h-[400px] object-cover shadow-2xl border-8 border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbI6NI1AtG4cL8vlbgwwfnvAbehPlkA8Ym-IPTLPSw1QW9unr2lwUEpc2Hf3lqbmyLFm9xTxDoQn-XlY6IoJiLauA9SAh7sikBovIuTmKNe0U3XYc1JlF5ACZTHAKDq5DlyUcUoHSMD17EzCAGn-JmR7bbMmo1lfbw1M1bCkLubwgfWX8JkatlINBkKSOtyExAMCQIGMyowhDndmOciHPVOHVBmLW87EddCtvmwB-zGwg5PxRug3gPJjUyArR54oRgFabVGQ4B0ofm"/>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="py-xl bg-white" id="services">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="text-center mb-lg">
+                    <span class="bg-primary/10 text-primary px-4 py-1.5 rounded-full text-caption font-bold uppercase tracking-wider mb-4 inline-block">Our Services</span>
+                    <h2 class="font-headline-md text-headline-md text-brand-navy">Excellence in Dentistry</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+                    <!-- Service 1 -->
+                    <div class="bg-white p-md rounded-2xl border border-surface-container shadow-[0_8px_30px_rgba(31,61,73,0.05)] hover:translate-y-[-8px] transition-all duration-300">
+                        <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-sm">
+                            <span class="material-symbols-outlined text-primary text-[32px]">stethoscope</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-brand-navy mb-xs">Dental Checkups</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Professional care for your smile. Comprehensive examinations ensuring long-term health.</p>
+                        <div class="mt-sm pt-sm border-t border-surface-container flex justify-between items-center">
+                            <span class="bg-primary/5 text-primary text-caption font-bold px-3 py-1 rounded-full">General</span>
+                            <span class="text-primary font-bold">From £60</span>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="bg-white p-md rounded-2xl border border-surface-container shadow-[0_8px_30px_rgba(31,61,73,0.05)] hover:translate-y-[-8px] transition-all duration-300">
+                        <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-sm">
+                            <span class="material-symbols-outlined text-primary text-[32px]">auto_awesome</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-brand-navy mb-xs">Teeth Whitening</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Brighten your smile today. Advanced whitening technology for visible results instantly.</p>
+                        <div class="mt-sm pt-sm border-t border-surface-container flex justify-between items-center">
+                            <span class="bg-primary/5 text-primary text-caption font-bold px-3 py-1 rounded-full">Cosmetic</span>
+                            <span class="text-primary font-bold">From £250</span>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="bg-white p-md rounded-2xl border border-surface-container shadow-[0_8px_30px_rgba(31,61,73,0.05)] hover:translate-y-[-8px] transition-all duration-300">
+                        <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-sm">
+                            <span class="material-symbols-outlined text-primary text-[32px]">emergency</span>
+                        </div>
+                        <h3 class="font-headline-sm text-headline-sm text-brand-navy mb-xs">Emergency Care</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">We are here when you need us most. Urgent dental support available 24/7 for our patients.</p>
+                        <div class="mt-sm pt-sm border-t border-surface-container flex justify-between items-center">
+                            <span class="bg-primary/5 text-primary text-caption font-bold px-3 py-1 rounded-full">Urgent</span>
+                            <span class="text-primary font-bold">Priority</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prices Section -->
+        <section class="py-xl bg-surface-container-low" id="prices">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="flex flex-col md:flex-row gap-lg items-center">
+                    <div class="w-full md:w-1/2">
+                        <img alt="Dental tools close up" class="rounded-[32px] shadow-lg w-full h-[300px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcAn1a8cLsxVqP7bPwIdPsd7_ZtWN75_k2OzC0LPQGCyMPPnLUWLcXrcCL86yL7T0tgm8AyoONZkwGXdQBFX8R3Vt8ONY2l9Ns123XzTFOm_iEtrxtj7aoq4iOkCUvtO2lgNA7-hqe3W2AoJI7_6IMREl0uLgvMPcChkD26dt32owzccMXk26ARL4sWujHfmA2HpiBWvWexUHooBztnzENHkDA6tp6tcrPE7-cybHBh9KEjKCgnfXGnNyuT3LgxljsZ76tRV040mkB"/>
+                    </div>
+                    <div class="w-full md:w-1/2 space-y-md">
+                        <h2 class="font-headline-md text-headline-md text-brand-navy">Transparent Pricing</h2>
+                        <div class="space-y-sm">
+                            <div class="flex justify-between items-center p-sm bg-white rounded-xl border border-surface-container">
+                                <span class="font-label-md text-label-md text-on-surface">General checkup</span>
+                                <span class="font-headline-sm text-headline-sm text-primary">From £60</span>
+                            </div>
+                            <div class="flex justify-between items-center p-sm bg-white rounded-xl border border-surface-container">
+                                <span class="font-label-md text-label-md text-on-surface">Hygiene &amp; Cleaning</span>
+                                <span class="font-headline-sm text-headline-sm text-primary">From £80</span>
+                            </div>
+                            <div class="flex justify-between items-center p-sm bg-white rounded-xl border border-surface-container">
+                                <span class="font-label-md text-label-md text-on-surface">Professional Whitening</span>
+                                <span class="font-headline-sm text-headline-sm text-primary">From £250</span>
+                            </div>
+                            <div class="flex justify-between items-center p-sm bg-white rounded-xl border border-surface-container">
+                                <span class="font-label-md text-label-md text-on-surface">Implant Consultation</span>
+                                <span class="font-body-md text-body-md italic text-on-surface-variant">By appointment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-xl" id="contact">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+                    <div class="space-y-lg">
+                        <h2 class="font-headline-md text-headline-md text-brand-navy">Get In Touch</h2>
+                        <div class="space-y-md">
+                            <div class="flex gap-sm">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                                    <span class="material-symbols-outlined text-primary">location_on</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-label-md text-label-md text-on-surface">Our Location</h4>
+                                    <p class="font-body-md text-body-md text-on-surface-variant">123 Example Street, London, EC1A 4AA</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-sm">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                                    <span class="material-symbols-outlined text-primary">schedule</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-label-md text-label-md text-on-surface">Opening Hours</h4>
+                                    <p class="font-body-md text-body-md text-on-surface-variant">Mon-Fri: 9AM - 6PM</p>
+                                    <p class="font-body-md text-body-md text-on-surface-variant">Sat: 10AM - 3PM</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-sm">
+                                <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                                    <span class="material-symbols-outlined text-primary">mail</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-label-md text-label-md text-on-surface">Email Address</h4>
+                                    <p class="font-body-md text-body-md text-on-surface-variant">hello@brightsmile.example</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-[32px] overflow-hidden h-[350px] shadow-lg">
+                        <img alt="Map location placeholder" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOb19rqixu_9W1OXEwPmXjqRTQMYeyg5ipH2YT3EZoJd3Q4oANSDP5GcBLIk3V4zAFFZOjvG9Cb7-gZ-YHmBqtd34nq_Irgb2XcRLM6yf6NmBo4qnVQTsEYWv7SNJou4lk7lXkytBW5rwKi2XltsqLG0IREXR6AbH_TWRkhFsVrgmo-W3FXxjKfuuMTKj0aWDl3IUCuSFhVntbjcDp3aF8EYkI51jLYHrmkeo3QR-yD90GvGLN8K5TEnD3eqEXJbwcdopulepG615K"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-high py-xl">
+        <div class="w-full px-margin-mobile md:px-gutter max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-md">
+            <div class="flex flex-col items-center md:items-start gap-xs">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">BrightSmile Dental AI</h3>
+                <p class="font-caption text-caption text-on-surface-variant">© 2024 BrightSmile Dental Clinic. All rights reserved.</p>
+            </div>
+            <div class="flex gap-sm">
+                <a class="font-caption text-caption text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+                <a class="font-caption text-caption text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+                <a class="font-caption text-caption text-on-surface-variant hover:text-primary transition-colors" href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- EMBED LEADPILOT AI WIDGET SCRIPT -->
+    <script src="/static/widget.js" data-business-id="demo"></script>
+
+    <!-- Atmospheric Reveal Script -->
+    <script>
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
